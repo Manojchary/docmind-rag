@@ -1,0 +1,8 @@
+{
+  "metrics": {
+    "retrieval_hit_rate": null,
+    "keyword_coverage": null,
+    "faithfulness": null
+  },
+  "questions": []
+}

@@ -2,6 +2,8 @@
 
 Docmind is a small document question answering app. It indexes PDF, text, and Markdown files, retrieves matching passages, and asks a language model to answer with citations to the source file, page, and chunk.
 
+Try the live app: [docmind-rag-ivory.vercel.app](https://docmind-rag-ivory.vercel.app).
+
 ## Architecture
 
 ```mermaid
